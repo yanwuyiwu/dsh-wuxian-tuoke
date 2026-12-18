@@ -1,0 +1,47 @@
+{
+  "name": "dsh-wuxian-tuoke",
+  "version": "1.8.0",
+  "description": "无限拓客 —— 付费授权的 DSH 社媒评论区 AI 获客工作台（卡密激活）",
+  "type": "module",
+  "main": "./host/index.js",
+  "exports": {
+    ".": "./host/index.js",
+    "./client": "./client.js",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "host",
+    "test",
+    "client.js",
+    "cordis.patch.yml",
+    "fixtures",
+    "README.md",
+    "FEISHU-GUIDE.md",
+    "LICENSE",
+    "assets",
+    "install.sh",
+    "uninstall.sh"
+  ],
+  "engines": {
+    "node": ">=22.5",
+    "dsh": ">=0.2.0-rc.2"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.mjs",
+    "start": "node host/selftest.js",
+    "selftest": "node host/selftest.js"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web"
+    }
+  },
+  "license": "UNLICENSED",
+  "author": "wuxian-tuoke",
+  "contact": {
+    "wechat": "16755432111"
+  }
+}
