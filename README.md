@@ -22,7 +22,7 @@
 在 DSH 中通过插件市场安装，或：
 
 ```bash
-dsh plugin add <本仓库地址>
+dsh plugin add https://github.com/yanwuyiwu/dsh-wuxian-tuoke/releases/download/v1.8.0/dsh-wuxian-tuoke-1.8.0.tgz
 ```
 
 安装后在侧栏打开「无限拓客」。首次使用：
